@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "3.0.3",
-  "expires_at": 1809271848,
+  "version": "3.0.7",
+  "expires_at": 1812666227,
   "platforms": {
     "amd64": {
-      "url": "https://github.com/longhd2/ViPi_Offline/releases/download/server-3.0.3/vipi-update-amd64.tar.gz",
-      "sha256": "69d3805331b2b659baf1753a896df4f41bff63bbf63259a94c287338add731d1",
-      "size": 42217616,
+      "url": "https://github.com/longhd2/ViPi_Offline/releases/download/server-3.0.7/vipi-update-amd64.tar.gz",
+      "sha256": "fdbfbca4d8d58465b5245880e9e1b1158d683b9b2fa47a4f52e1190cb5c3c2b7",
+      "size": 46364062,
       "runtime": "py313-202610-amd64"
     },
     "arm64": {
-      "url": "https://github.com/longhd2/ViPi_Offline/releases/download/server-3.0.3/vipi-update-arm64.tar.gz",
-      "sha256": "2d78eced765a5c9b1c8f1386bab625c14f315307a2d4c4fc7fbbd2523a47d5fa",
-      "size": 39377578,
+      "url": "https://github.com/longhd2/ViPi_Offline/releases/download/server-3.0.7/vipi-update-arm64.tar.gz",
+      "sha256": "349390eb58bfae56e5c4cc6e4023a32d5796fac4b6a233d6e8fc2c2f4bb5cc0c",
+      "size": 43119958,
       "runtime": "py313-202610-arm64"
     }
   }

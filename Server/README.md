@@ -22,6 +22,12 @@ Máy đã có ViPi nên cập nhật từ trang quản trị để giữ cấu h
 
 Hướng dẫn có các bước lấy khóa Groq API và kết nối ESP32.
 
+## ViPi Server 3.0.7
+
+Bổ sung tinh chỉnh độ nhạy VAD/STT/TTS và thử mic trực tiếp trên trang quản trị, chẩn đoán kỹ năng (Skill Doctor), tối ưu phản hồi và phát nhạc/tin tức YouTube ổn định hơn, thêm các kỹ năng mới (Bản tin buổi sáng, Hướng dẫn từng bước, Nối từ, Dịch câu nói, Chế độ ngủ, Toán cho bé, gọi nội bộ Intercom), hỗ trợ giọng đọc Wyoming TTS và giao diện quản trị mới.
+
+[Tải ViPi Server 3.0.7](https://github.com/longhd2/ViPi_Offline/releases/tag/server-3.0.7).
+
 ## ViPi Server 3.0.3
 
 Bổ sung tin tức, kể chuyện, kiến thức và các nội dung hỏi đáp. Cho phép chọn dịch vụ nhận giọng nói chính và dự phòng; cải thiện phát giọng nói theo luồng và xử lý hạn mức dịch vụ. Một số nội dung cần kết nối hoặc khóa API của dịch vụ tương ứng.

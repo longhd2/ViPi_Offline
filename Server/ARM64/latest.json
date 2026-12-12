@@ -1,9 +1,9 @@
 {
   "product": "ViPi Server Docker",
-  "version": "3.0.3",
+  "version": "3.0.7",
   "platform": "linux/arm64",
-  "url": "https://github.com/longhd2/ViPi_Offline/releases/download/server-3.0.3/ViPi_Server_Docker_ARM64.zip",
-  "size": 462905471,
-  "sha256": "2e414efe05819b4b074a7ad7be1136b15c84b282bd055ea9bb04e4fc0eb0ea06",
-  "ota_enable_url": "https://github.com/longhd2/ViPi_Offline/releases/download/server-3.0.3/ViPi_Server_OTA_Enable.zip"
+  "url": "https://github.com/longhd2/ViPi_Offline/releases/download/server-3.0.7/ViPi_Server_Docker_ARM64.zip",
+  "size": 467021885,
+  "sha256": "5c785b43b993aa3a5219c6c286fbf293d106fde468ee81746801dd14b9b3e06b",
+  "ota_enable_url": "https://github.com/longhd2/ViPi_Offline/releases/download/server-3.0.7/ViPi_Server_OTA_Enable.zip"
 }
