@@ -1,23 +1,23 @@
 {
   "product": "ViPi ESP32 Client",
   "channel": "stable",
-  "version": "3.0.2",
-  "build_id": "20261212-214622-b532817",
-  "build_time": "2026-12-12T21:46:22Z",
-  "git_commit": "b532817",
+  "version": "3.0.3",
+  "build_id": "20261214-161930-0efdeb4",
+  "build_time": "2026-12-14T16:19:30Z",
+  "git_commit": "0efdeb4",
   "ota": {
-    "url": "https://github.com/longhd2/ViPi_Offline/releases/download/client-v3.0.2/VIPI_APP.bin",
-    "size": 2644256,
-    "sha256": "8762e819eb45c0eae341b18b62446c5b468221b015101ac1641936413dd6a0c1"
+    "url": "https://github.com/longhd2/ViPi_Offline/releases/download/client-v3.0.3/VIPI_APP.bin",
+    "size": 3390144,
+    "sha256": "70a26d6e12844e97b802f8c9dab9a50f768a792c991da0369ce200011afba57b"
   },
   "files": {
     "VIPI_APP.bin": {
-      "size": 2644256,
-      "sha256": "8762e819eb45c0eae341b18b62446c5b468221b015101ac1641936413dd6a0c1"
+      "size": 3390144,
+      "sha256": "70a26d6e12844e97b802f8c9dab9a50f768a792c991da0369ce200011afba57b"
     },
     "VIPI_FULL.bin": {
       "size": 16777216,
-      "sha256": "38e22fc6c2895ba20937f5134885d2e49cbaa1e353b5826b784416f979d7a884"
+      "sha256": "5f7bb738f68ab098da35b01bf1e17e678ee847254d40c9604429488a39d1552b"
     },
     "VIPI_SOUNDS.bin": {
       "size": 988440,
@@ -26,7 +26,7 @@
   },
   "partition": {
     "ota_size": 3670016,
-    "storage_offset": 10551296,
-    "storage_size": 6225920
+    "storage_offset": 11599872,
+    "storage_size": 5177344
   }
 }

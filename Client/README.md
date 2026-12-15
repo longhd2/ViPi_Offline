@@ -2,11 +2,11 @@
 
 Firmware Client hiện tại:
 
-`3.0.2`
+`3.0.3`
 
 GitHub Release:
 
-`client-v3.0.2`
+`client-v3.0.3`
 
 ## Firmware
 
