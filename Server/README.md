@@ -1,3 +1,11 @@
+## ViPi Server 3.1.1 (Rust — ARM64 & AMD64)
+
+Bản siêu nhẹ biên dịch sẵn (~11 MB binary, ~13.9 MB RAM nền trên TX3 ARM64), 418/418 unit tests (0 warnings), nén FLAC Fixed giảm 72.8% upload Google STT, Web Admin V4 + Family Hub (`/family`), đầy đủ Home Assistant, lịch âm, uống thuốc, hộp thư gia đình, thói quen/streak, Can Chi, ghi chú giọng nói và luật tự động hóa.
+
+- [Tải ViPi Server 3.1.1 (Rust)](https://github.com/longhd2/ViPi_Offline/releases/tag/server-rust-3.1.1)
+- [README Rust 3.1.1](./README_RUST.md)
+- [Hướng dẫn sử dụng & Danh mục Skills](./USER_GUIDE_SKILLS.md)
+
 # ViPi Server
 
 ## Cài trực tiếp trên máy chủ
